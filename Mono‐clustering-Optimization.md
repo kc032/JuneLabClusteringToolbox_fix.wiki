@@ -1,5 +1,5 @@
 # Optimization metric
-The purpose of the section is determine the optimal number of clusters for your data. 
+The purpose of the section is to determine the optimal number of clusters for your data. Ideally, the methods agree on the number of clusters needed to describe your data. If they do not, we use the number of clusters that 2/3 agree on.
 
 ## Silhouette
 The Silhouette index reflects the separation distance between clusters of data. It ranges from -1 to +1, with +1 indicating well-separated clusters, 0 indicating very close clusters, and negative values indicating overlapping clusters. Overlapping clusters also indicate that samples may be assigned to the wrong cluster. 
