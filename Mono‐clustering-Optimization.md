@@ -10,6 +10,6 @@ DBI calculates the average similarity of each cluster. Lower values indicate low
 On the plots, look for the number of clusters with the **lowest** value.
 
 ## Calinski-Harabasz (CH) or Variance Ratio Criterion
-CH essentially describes a ratio of cluster separation:cohesion. So, the higher CH index is, the better the clusters are separated and denser.
+CH essentially describes a ratio of cluster separation:cohesion. So, the higher CH index is, the better the clusters are separated, and each cluster is denser.
 
 On the plots, look for the number of clusters with the **highest** value.
