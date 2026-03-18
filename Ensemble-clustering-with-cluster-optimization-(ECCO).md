@@ -1,4 +1,4 @@
-# What does ECCO?
+# What does ECCO do?
 One of the challenges of ECCO is learning to interpret the output since the co-occurance plots are quite different compared to other omics outputs. 
 
 In less technical terms, ECCO runs through combinations of linkages, distances, correlations and optimizers to reach a consensus for which features (e.g. metabolites, sample treatments, etc.) should cluster together so that there is less bias on the clustering solution. The resulting feature clusters can be used to identify similarities and differences between groups. The best description of what a cluster represents is that a cluster is a subtype (e.g. you have many kinds of dogs but one cluster might be Great Danes and another might be Poodles, given how the measures collected from all your experimental groups group together). If you input metabolomic data as expected, then the interpretation is that the ouput clusters represent metabolic subtypes where a cluster is a group of metabolites (regardless of actual experimental group) that consistently group together in multiple solutions. 
