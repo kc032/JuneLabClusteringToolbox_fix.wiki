@@ -19,7 +19,7 @@ One of the nice things about ECCO is that it does not care if the mz column is a
 
 So, for example, if we have a bunch of mice that we have metabolites for (young and old groups of males and females), we can cluster by sample rather than m/z value. This results in an ECCO plot where a cluster may have mostly old males, old females, young males, and young females. At least this is what you would expect if all the animals have similar metabolic states compared to the rest of the animals in their group. However, maybe there is a young male who has consistently been an outlier in other measures of the study and shows up within the old male or young female cluster. This can provide targets to look into for insight into how that young male is different than the rest of the young male group, which may be biologically significant. 
 
-# ECCO can be used on non-biological "omic" data
+## ECCO can be used on non-biological "omic" data
 If you have a bunch of measures from various experiments on the sample samples, you may want to cluster them to understand how they relate to each other and if there are any sub-types occuring. ECCO is a good method to do that with once all the measures are scaled and normalized.
 
 For example, I have used it with mechanical and material information to understand how these measures changed with aging and diet.
